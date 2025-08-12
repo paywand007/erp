@@ -1,0 +1,24 @@
+# Development Environment
+development:
+  adapter: mysql2
+  encoding: utf8mb4
+  collation: utf8mb4_unicode_ci
+  database: purchase_request_system_development
+  username: root
+  password: root
+  host: localhost
+  port: 3306
+  pool: 25
+  socket: /Applications/MAMP/tmp/mysql/mysql.sock
+
+test:
+  adapter: mysql2
+  encoding: utf8mb4
+  collation: utf8mb4_unicode_ci
+  database: purchase_request_system_test
+  username: root
+  password: root
+  host: localhost
+  port: 3306
+  pool: 5
+  socket: /Applications/MAMP/tmp/mysql/mysql.sock
